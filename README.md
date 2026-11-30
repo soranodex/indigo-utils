@@ -1,2 +1,5 @@
 # indigo-utils
-Lightweight Terraform utilities and helpers (indigo-utils)
+
+Lightweight `Terraform` utilities maintained by @soranodex.
+
+- Focus: Designing calm interfaces and reliable background jobs.
